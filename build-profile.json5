@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\yangnian\\.ohos\\config\\default_harmony_p-RyD1AmzdEzVPw6xaDk9YIpPzsQgVJY3r6ekzF9_aE=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001A04411F7F937EF19CAD9C914368B26F807A8C3803A50D51CAE0CA8C02CAB3A452916D92833DF9",
+          "profile": "C:\\Users\\yangnian\\.ohos\\config\\default_harmony_p-RyD1AmzdEzVPw6xaDk9YIpPzsQgVJY3r6ekzF9_aE=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\yangnian\\.ohos\\config\\default_harmony_p-RyD1AmzdEzVPw6xaDk9YIpPzsQgVJY3r6ekzF9_aE=.p12",
+          "storePassword": "0000001AEB3969AA42773761D43A497DDBF79FC3464465342C85AE70F25D635AEC3578E1B951CD6D08F9"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.0.1(21)",
+        "compatibleSdkVersion": "6.0.1(21)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
